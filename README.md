@@ -17,7 +17,7 @@ You need to have it installed on your machine.
 To clone the project on your machine, install the required dependencies and run the server, follow these commands:
 
 ```sh
-$ git clone https://github.com/springload/react-redux-exercise.git
+$ git clone https://github.com/jimmy1010-web/react-redux-exercise.git
 
 $ cd react-redux-exercise
 
